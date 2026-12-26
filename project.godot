@@ -10,8 +10,8 @@ config_version=5
 
 [application]
 
-config/name="IONFALL"
-config/version="1.0.0"
+config/name="Counter Heart 2"
+config/version="0.1.0"
 run/main_scene="res://core/boot.tscn"
 run/flush_stdout_on_print=true
 config/quit_on_go_back=false
